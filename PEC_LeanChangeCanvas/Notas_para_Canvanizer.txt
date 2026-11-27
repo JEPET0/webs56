@@ -1,0 +1,62 @@
+NOTAS PARA PEGAR EN CANVANIZER (una nota por línea, en el bloque indicado)
+Título del canvas: Hot Desk y teletrabajo por rol – Lean Change Canvas
+
+=== 1. Urgencia [Urgency] ===
+Aglomeraciones en la sede central: los martes-jueves acuden ~480 personas para 420 puestos; lunes y viernes queda vacío ~40 % del espacio.
+Coste inmobiliario elevado (alquiler, energía, limpieza) de puestos fijos infrautilizados.
+Demanda de flexibilidad de la plantilla y pérdida de candidatos/talento frente a empresas con modelo híbrido.
+Decisores clave: Dirección General, Dirección de RRHH (patrocinador), Dirección Financiera, Servicios Generales, IT y RLT.
+
+=== 2. Destinatarios del cambio [Change Recipients] ===
+Roles teletrabajables (administración, finanzas, marketing, IT, RRHH): pasan a hot desk + teletrabajo.
+Roles presenciales (recepción, mantenimiento, atención al cliente presencial, almacén): mantienen puesto fijo.
+Mandos intermedios: deben dirigir equipos híbridos; foco de mayor resistencia (cultura presencialista).
+Champions: responsables de IT y Marketing (ya trabajan en remoto) y un embajador voluntario por planta.
+Habilitadores: Servicios Generales (espacios), IT (herramienta) y RLT (acuerdo de teletrabajo).
+
+=== 3. Visión [Vision] ===
+Lema: «Oficina para colaborar, casa para concentrarse: tú eliges dónde aportas más valor».
+Comportamientos clave: reservar antes de venir, política de mesa limpia, coordinar «días de equipo».
+Dirigir por objetivos y resultados, no por presencia en la silla.
+Mensaje por nivel: Dirección = ahorro y talento; mandos = equipos más autónomos; empleados = conciliación.
+
+=== 4. Estado objetivo [Target State] ===
+Matriz de elegibilidad por rol: A presencial (puesto fijo), B híbrido 2-3 días/semana, C mayoritariamente remoto → Urgencia 3.
+Sistema de reservas (web/app + Outlook/Teams): mapa de planta, check-in con QR y liberación automática si no hay check-in a las 10:00 → Urgencia 1.
+Ratio 0,7 puestos por empleado elegible, con zonas de concentración, colaboración y salas → Urgencia 2.
+Taquillas personales y kit de teletrabajo (portátil, monitor, ayuda de gastos) según la Ley 10/2021.
+Metáfora: «La oficina como un hotel: reservas, usas y dejas la habitación lista».
+
+=== 5. Acciones (MVC) [Action] ===
+Sem. 1-2 · RRHH + mandos clasifican el 100 % de los roles en la matriz A/B/C.
+Sem. 2-4 · IT configura la herramienta de reservas SaaS para la planta piloto (planta 3).
+Sem. 3 · Servicios Generales señaliza 60 puestos con QR e instala taquillas.
+Sem. 4 · Formación de 30 min + guía rápida a los ~80 empleados de Marketing e IT.
+Sem. 5-12 · Piloto de 8 semanas con retrospectiva quincenal junto a los champions.
+Sem. 13 · Revisión go/no-go con Dirección y despliegue por oleadas (1 departamento/mes).
+
+=== 6. Inversión requerida [Required Investments] ===
+Licencia de la herramienta de reservas (≈3-5 €/usuario/mes) e integración con Microsoft 365.
+Taquillas, señalización QR, docking stations y monitores estandarizados.
+Kit y compensación de gastos de teletrabajo (acuerdo de trabajo a distancia).
+Tiempo: 0,5 FTE de RRHH y 0,5 FTE de IT durante 3 meses; 2 h de formación por empleado.
+Barreras: cultura presencialista, apego al «puesto propio», desconfianza de mandos, negociación con la RLT y PRL en el domicilio.
+
+=== 7. Beneficios [Benefits] ===
+Cuantitativos: ~30 % menos puestos necesarios, ahorro en alquiler/energía, ocupación punta < 85 % y menos horas de desplazamiento.
+Cualitativos: conciliación, mayor satisfacción y compromiso, mejor employer branding y atracción de talento.
+Espacios más colaborativos y avance en la digitalización y en la cultura de confianza.
+
+=== 8. Criterios de éxito [Success Criteria] ===
+Ocupación diaria entre 60 % y 85 %; ningún día por encima del 90 %.
+≥ 90 % de las visitas con reserva previa y tasa de no-show < 10 %.
+Satisfacción del piloto ≥ 7/10 y ≥ 70 % de participantes quiere continuar.
+Sin descenso en el cumplimiento de objetivos del equipo frente al trimestre anterior.
+Criterio de rechazo/ajuste: satisfacción < 5/10 u ocupación > 95 % durante 3 semanas → corregir antes de escalar.
+
+=== 9. Comunicación [Communication] ===
+High touch: kick-off presencial de Dirección General + RRHH, reuniones de equipo con cada mando y sesiones de preguntas y respuestas.
+Push: email del CEO, FAQ en la intranet, vídeo tutorial de la reserva y cartelería en planta.
+Feedback: canal de Teams #hotdesk, encuesta pulso quincenal y buzón anónimo.
+Evolución a autoservicio: base de conocimiento y guías en la intranet.
+
